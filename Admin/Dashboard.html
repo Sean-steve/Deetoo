@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons+Outlined" rel="stylesheet"/>
+<title>SwiftGo Admin Dashboard</title>
+<link href="data:image/x-icon;base64," rel="icon" type="image/x-icon"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<style type="text/tailwindcss">
+    :root {
+      --brand-primary: #4f46e5;
+      --brand-secondary: #f0f9ff;
+      --text-primary: #18181b;
+      --text-secondary: #71717a;
+      --surface-primary: #ffffff;
+      --surface-secondary: #f9fafb;
+      --border-primary: #e5e7eb;
+    }
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+    }
+  </style>
+</head>
+<body class="bg-surface-secondary text-text-primary">
+<div class="flex min-h-screen">
+<aside class="w-64 bg-surface-primary border-r border-border-primary flex flex-col">
+<div class="flex items-center gap-3 px-6 py-5 border-b border-border-primary">
+<div class="w-8 h-8 text-brand-primary">
+<svg fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path clip-rule="evenodd" d="M12.0799 24L4 19.2479L9.95537 8.75216L18.04 13.4961L18.0446 4H29.9554L29.96 13.4961L38.0446 8.75216L44 19.2479L35.92 24L44 28.7521L38.0446 39.2479L29.96 34.5039L29.9554 44H18.0446L18.04 34.5039L9.95537 39.2479L4 28.7521L12.0799 24Z" fill="currentColor" fill-rule="evenodd"></path>
+</svg>
+</div>
+<h1 class="text-xl font-bold text-text-primary">SwiftGo</h1>
+</div>
+<nav class="flex-1 px-4 py-6 space-y-2">
+<a class="flex items-center gap-3 px-4 py-2 text-sm font-semibold rounded-md bg-brand-secondary text-brand-primary" href="#">
+<span class="material-icons-outlined">dashboard</span>
+          Dashboard
+        </a>
+<a class="flex items-center gap-3 px-4 py-2 text-sm font-medium rounded-md text-text-secondary hover:bg-surface-secondary" href="#">
+<span class="material-icons-outlined">receipt_long</span>
+          Orders
+        </a>
+<a class="flex items-center gap-3 px-4 py-2 text-sm font-medium rounded-md text-text-secondary hover:bg-surface-secondary" href="#">
+<span class="material-icons-outlined">storefront</span>
+          Vendors
+        </a>
+<a class="flex items-center gap-3 px-4 py-2 text-sm font-medium rounded-md text-text-secondary hover:bg-surface-secondary" href="#">
+<span class="material-icons-outlined">group</span>
+          Users
+        </a>
+<a class="flex items-center gap-3 px-4 py-2 text-sm font-medium rounded-md text-text-secondary hover:bg-surface-secondary" href="#">
+<span class="material-icons-outlined">bar_chart</span>
+          Reports
+        </a>
+<a class="flex items-center gap-3 px-4 py-2 text-sm font-medium rounded-md text-text-secondary hover:bg-surface-secondary" href="#">
+<span class="material-icons-outlined">settings</span>
+          Settings
+        </a>
+</nav>
+<div class="px-6 py-5 border-t border-border-primary">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 bg-center bg-no-repeat bg-cover rounded-full" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBe6k2EtbrdkePTCrM7sq4D5TlRlRCECr1R2w0ohQL6B41MwN0xVklVdv_biJXKPYgZ606Ar1l6eh-O1EqFThMfCwE0UD27l5V7KusXI47f6bgabHb2-qIhqL9mJtcj2IdNHLALXHv-4WSzIJBDJGdSOD65AA7CKWAPg8_ha9T4Q0rfNGs-q8Bqqyec_6G_Hz85Pgzqs7Ae8N_5Q0LTw-7FRz3yfolAJ-FO8GPtg8fyM9boT-7bUHupuyKBB9BXTpsJaQsdkLGXI3VZ");'></div>
+<div>
+<p class="text-sm font-semibold text-text-primary">Alex Turner</p>
+<p class="text-xs text-text-secondary">Admin</p>
+</div>
+</div>
+</div>
+</aside>
+<main class="flex-1">
+<header class="flex items-center justify-between px-10 py-4 bg-surface-primary border-b border-border-primary">
+<h2 class="text-2xl font-bold text-text-primary">Dashboard</h2>
+<div class="flex items-center gap-4">
+<button class="p-2 rounded-full hover:bg-surface-secondary">
+<span class="material-icons-outlined text-text-secondary">notifications</span>
+</button>
+<button class="p-2 rounded-full hover:bg-surface-secondary">
+<span class="material-icons-outlined text-text-secondary">help_outline</span>
+</button>
+</div>
+</header>
+<div class="p-10">
+<div class="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
+<div class="p-6 bg-white border rounded-lg shadow-sm border-border-primary">
+<div class="flex items-start justify-between">
+<div>
+<p class="text-sm font-medium text-text-secondary">Total Orders</p>
+<p class="mt-1 text-3xl font-bold text-text-primary">1,234</p>
+</div>
+<div class="p-2 rounded-md bg-indigo-100 text-brand-primary">
+<span class="material-icons-outlined">shopping_cart</span>
+</div>
+</div>
+<p class="mt-4 text-xs text-text-secondary"><span class="font-semibold text-green-600">+5%</span> from last week</p>
+</div>
+<div class="p-6 bg-white border rounded-lg shadow-sm border-border-primary">
+<div class="flex items-start justify-between">
+<div>
+<p class="text-sm font-medium text-text-secondary">Total Revenue</p>
+<p class="mt-1 text-3xl font-bold text-text-primary">$56,789</p>
+</div>
+<div class="p-2 rounded-md bg-green-100 text-green-600">
+<span class="material-icons-outlined">attach_money</span>
+</div>
+</div>
+<p class="mt-4 text-xs text-text-secondary"><span class="font-semibold text-green-600">+2.1%</span> from last week</p>
+</div>
+<div class="p-6 bg-white border rounded-lg shadow-sm border-border-primary">
+<div class="flex items-start justify-between">
+<div>
+<p class="text-sm font-medium text-text-secondary">Active Users</p>
+<p class="mt-1 text-3xl font-bold text-text-primary">456</p>
+</div>
+<div class="p-2 rounded-md bg-blue-100 text-blue-600">
+<span class="material-icons-outlined">person</span>
+</div>
+</div>
+<p class="mt-4 text-xs text-text-secondary"><span class="font-semibold text-green-600">+10</span> new users today</p>
+</div>
+<div class="p-6 bg-white border rounded-lg shadow-sm border-border-primary">
+<div class="flex items-start justify-between">
+<div>
+<p class="text-sm font-medium text-text-secondary">Pending Approvals</p>
+<p class="mt-1 text-3xl font-bold text-text-primary">12</p>
+</div>
+<div class="p-2 rounded-md bg-amber-100 text-amber-600">
+<span class="material-icons-outlined">pending_actions</span>
+</div>
+</div>
+<p class="mt-4 text-xs text-text-secondary"><span class="font-semibold text-amber-600">3</span> new requests</p>
+</div>
+</div>
+<div class="grid grid-cols-1 gap-6 mt-8 lg:grid-cols-3">
+<div class="col-span-1 p-6 bg-white border rounded-lg shadow-sm lg:col-span-2 border-border-primary">
+<h3 class="text-lg font-semibold text-text-primary">Orders Over Time</h3>
+<p class="text-sm text-text-secondary">Performance in the last 6 months</p>
+<div class="h-64 mt-4 -ml-4">
+<svg fill="none" height="100%" preserveAspectRatio="none" viewBox="0 0 500 250" width="100%" xmlns="http://www.w3.org/2000/svg">
+<path d="M0 220L50 180L100 200L150 140L200 160L250 100L300 120L350 60L400 80L450 20L500 40V250H0V220Z" fill="url(#paint0_linear_chart)"></path>
+<path d="M0 220L50 180L100 200L150 140L200 160L250 100L300 120L350 60L400 80L450 20L500 40" stroke="var(--brand-primary)" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+<defs>
+<linearGradient gradientUnits="userSpaceOnUse" id="paint0_linear_chart" x1="250" x2="250" y1="20" y2="250">
+<stop stop-color="var(--brand-primary)" stop-opacity="0.1"></stop>
+<stop offset="1" stop-color="var(--brand-primary)" stop-opacity="0"></stop>
+</linearGradient>
+</defs>
+</svg>
+</div>
+</div>
+<div class="p-6 bg-white border rounded-lg shadow-sm border-border-primary">
+<h3 class="text-lg font-semibold text-text-primary">Revenue by Category</h3>
+<p class="text-sm text-text-secondary">Top performing categories</p>
+<div class="mt-6 space-y-6">
+<div>
+<div class="flex justify-between text-sm font-medium text-text-secondary">
+<span>Food</span>
+<span>45%</span>
+</div>
+<div class="w-full mt-1 bg-gray-200 rounded-full h-2.5">
+<div class="bg-indigo-500 h-2.5 rounded-full" style="width: 45%"></div>
+</div>
+</div>
+<div>
+<div class="flex justify-between text-sm font-medium text-text-secondary">
+<span>Grocery</span>
+<span>30%</span>
+</div>
+<div class="w-full mt-1 bg-gray-200 rounded-full h-2.5">
+<div class="bg-green-500 h-2.5 rounded-full" style="width: 30%"></div>
+</div>
+</div>
+<div>
+<div class="flex justify-between text-sm font-medium text-text-secondary">
+<span>Pharmacy</span>
+<span>15%</span>
+</div>
+<div class="w-full mt-1 bg-gray-200 rounded-full h-2.5">
+<div class="bg-blue-500 h-2.5 rounded-full" style="width: 15%"></div>
+</div>
+</div>
+<div>
+<div class="flex justify-between text-sm font-medium text-text-secondary">
+<span>Other</span>
+<span>10%</span>
+</div>
+<div class="w-full mt-1 bg-gray-200 rounded-full h-2.5">
+<div class="bg-amber-500 h-2.5 rounded-full" style="width: 10%"></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+</div>
+
+</body></html>
